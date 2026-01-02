@@ -1,0 +1,282 @@
+/*!
+Theme Name: Vaishnavi Custom Theme
+Theme URI: https://github.com/vaishnavimankar795-dot/vaishnavi-custom-wordpress-theme
+Author: Vaishnavi Mankar
+Author URI: https://github.com/vaishnavimankar795-dot
+Description: A modern, clean, and responsive WordPress theme customized from the Underscores (_s) starter theme.
+Version: 1.0.0
+Tested up to: 6.4
+Requires PHP: 7.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: vaishnavi-custom-theme
+Tags: blog, business, portfolio, responsive, clean-ui
+*/
+
+/* =====================================================
+   RESET & BASE
+   ===================================================== */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+		Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	font-size: 16px;
+	line-height: 1.6;
+	color: #1f2933;
+	background-color: #f9fafb;
+}
+
+/* =====================================================
+   TYPOGRAPHY
+   ===================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+	font-weight: 700;
+	color: #111827;
+	margin-bottom: 0.75rem;
+}
+
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.875rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.25rem; }
+
+p {
+	margin-bottom: 1.25rem;
+	color: #374151;
+}
+
+a {
+	color: #4f46e5;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+a:hover {
+	color: #4338ca;
+}
+
+/* =====================================================
+   LAYOUT
+   ===================================================== */
+
+.site {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+.site-content {
+	margin-top: 40px;
+}
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.site-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 0;
+	border-bottom: 1px solid #e5e7eb;
+}
+
+.site-title a {
+	font-size: 1.75rem;
+	font-weight: 800;
+	color: #4f46e5;
+}
+
+.site-description {
+	font-size: 14px;
+	color: #6b7280;
+	margin-top: 4px;
+}
+
+/* =====================================================
+   NAVIGATION
+   ===================================================== */
+
+.main-navigation {
+	margin-top: 10px;
+}
+
+.main-navigation ul {
+	list-style: none;
+	display: flex;
+	gap: 20px;
+}
+
+.main-navigation a {
+	font-weight: 500;
+	padding: 8px 12px;
+	border-radius: 6px;
+	color: #1f2937;
+}
+
+.main-navigation a:hover {
+	background-color: #eef2ff;
+	color: #4338ca;
+}
+
+/* =====================================================
+   CONTENT
+   ===================================================== */
+
+.post,
+.page {
+	background: #ffffff;
+	padding: 30px;
+	border-radius: 12px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+	margin-bottom: 40px;
+}
+
+.entry-title {
+	margin-bottom: 15px;
+}
+
+.entry-content img {
+	max-width: 100%;
+	border-radius: 10px;
+	margin: 20px 0;
+}
+
+/* =====================================================
+   BUTTONS & FORMS
+   ===================================================== */
+
+button,
+input[type="submit"],
+input[type="button"] {
+	background-color: #4f46e5;
+	color: #ffffff;
+	border: none;
+	padding: 12px 18px;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 15px;
+	font-weight: 500;
+	transition: background-color 0.2s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+	background-color: #4338ca;
+}
+
+input,
+textarea {
+	width: 100%;
+	padding: 10px;
+	border-radius: 6px;
+	border: 1px solid #d1d5db;
+	margin-bottom: 15px;
+	font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+	outline: none;
+	border-color: #4f46e5;
+}
+
+/* =====================================================
+   COMMENTS
+   ===================================================== */
+
+.comments-area {
+	margin-top: 40px;
+}
+
+.comment-list {
+	list-style: none;
+}
+
+.comment-body {
+	background: #f3f4f6;
+	padding: 20px;
+	border-radius: 10px;
+	margin-bottom: 15px;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+.site-footer {
+	background-color: #111827;
+	color: #d1d5db;
+	padding: 40px 20px;
+	text-align: center;
+	margin-top: 60px;
+	border-radius: 16px 16px 0 0;
+}
+
+.site-footer a {
+	color: #a5b4fc;
+}
+
+.site-footer a:hover {
+	color: #c7d2fe;
+}
+
+/* =====================================================
+   ACCESSIBILITY
+   ===================================================== */
+
+.screen-reader-text {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+.screen-reader-text:focus {
+	position: static;
+	width: auto;
+	height: auto;
+	margin: 10px;
+	padding: 10px;
+	background: #ffffff;
+	color: #111827;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+	.site-header {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.main-navigation ul {
+		flex-direction: column;
+		gap: 10px;
+	}
+
+	.site {
+		padding: 15px;
+	}
+}
